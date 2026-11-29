@@ -1005,6 +1005,7 @@
 | [4449-binary-digit-score](./4449-binary-digit-score) |
 | [4456-last-visited-cell-in-a-directional-grid](./4456-last-visited-cell-in-a-directional-grid) |
 | [4482-assign-umbrella-on-rainy-days](./4482-assign-umbrella-on-rainy-days) |
+| [4487-find-the-mirror-exception](./4487-find-the-mirror-exception) |
 
 
 ## Union-Find
