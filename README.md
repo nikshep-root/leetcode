@@ -21,6 +21,7 @@
 | [1380-number-of-closed-islands](./1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](./1396-count-servers-that-communicate) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](./1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1459-apply-discount-every-n-orders](./1459-apply-discount-every-n-orders) |
 | [1464-reduce-array-size-to-the-half](./1464-reduce-array-size-to-the-half) |
 | [1477-product-of-the-last-k-numbers](./1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](./1486-find-the-distance-value-between-two-arrays) |
@@ -359,6 +360,7 @@
 
 | Problem Folder |
 | :--- |
+| [1459-apply-discount-every-n-orders](./1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](./1477-product-of-the-last-k-numbers) |
 | [1582-design-browser-history](./1582-design-browser-history) |
 | [1708-design-parking-system](./1708-design-parking-system) |
@@ -489,6 +491,7 @@
 | :--- |
 | [128-longest-consecutive-sequence](./128-longest-consecutive-sequence) |
 | [142-linked-list-cycle-ii](./142-linked-list-cycle-ii) |
+| [1459-apply-discount-every-n-orders](./1459-apply-discount-every-n-orders) |
 | [1464-reduce-array-size-to-the-half](./1464-reduce-array-size-to-the-half) |
 | [1635-number-of-good-pairs](./1635-number-of-good-pairs) |
 | [1776-minimum-operations-to-reduce-x-to-zero](./1776-minimum-operations-to-reduce-x-to-zero) |
