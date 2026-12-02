@@ -198,6 +198,7 @@
 | [3824-number-of-unique-xor-triplets-i](./3824-number-of-unique-xor-triplets-i) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [3950-maximum-k-to-sort-a-permutation](./3950-maximum-k-to-sort-a-permutation) |
+| [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 
 
 ## Bracket Sequences
@@ -904,6 +905,7 @@
 | [389-find-the-difference](./389-find-the-difference) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
+| [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [4411-count-rotations-with-exactly-k-equal-adjacent-pairs](./4411-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4432-find-mismatched-segments-between-two-strings](./4432-find-mismatched-segments-between-two-strings) |
 | [49-group-anagrams](./49-group-anagrams) |
@@ -990,6 +992,7 @@
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | [4363-minimum-total-price-after-applying-discounts](./4363-minimum-total-price-after-applying-discounts) |
+| [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [541-reverse-string-ii](./541-reverse-string-ii) |
 | [567-permutation-in-string](./567-permutation-in-string) |
 | [80-remove-duplicates-from-sorted-array-ii](./80-remove-duplicates-from-sorted-array-ii) |
