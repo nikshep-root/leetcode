@@ -904,6 +904,7 @@
 | [3812-smallest-palindromic-rearrangement-i](./3812-smallest-palindromic-rearrangement-i) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [4411-count-rotations-with-exactly-k-equal-adjacent-pairs](./4411-count-rotations-with-exactly-k-equal-adjacent-pairs) |
@@ -991,6 +992,7 @@
 | [344-reverse-string](./344-reverse-string) |
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
 | [4363-minimum-total-price-after-applying-discounts](./4363-minimum-total-price-after-applying-discounts) |
 | [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [541-reverse-string-ii](./541-reverse-string-ii) |
