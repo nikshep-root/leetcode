@@ -60,6 +60,7 @@
 | [2954-maximum-sum-of-almost-unique-subarray](./2954-maximum-sum-of-almost-unique-subarray) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](./3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3194-find-words-containing-character](./3194-find-words-containing-character) |
+| [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3251-maximum-area-of-longest-diagonal-rectangle](./3251-maximum-area-of-longest-diagonal-rectangle) |
@@ -292,6 +293,7 @@
 | [1777-determine-if-two-strings-are-close](./1777-determine-if-two-strings-are-close) |
 | [1890-sum-of-beauty-of-all-substrings](./1890-sum-of-beauty-of-all-substrings) |
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
+| [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
 
 
 ## Counting Sort
@@ -781,6 +783,7 @@
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
 | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
 | [2411-spiral-matrix-iv](./2411-spiral-matrix-iv) |
+| [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
 | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](./3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
