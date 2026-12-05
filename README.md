@@ -780,6 +780,7 @@
 | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](./3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | [4384-elevator-requests-i](./4384-elevator-requests-i) |
 | [498-diagonal-traverse](./498-diagonal-traverse) |
@@ -863,6 +864,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](./1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | [20-valid-parentheses](./20-valid-parentheses) |
+| [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [496-next-greater-element-i](./496-next-greater-element-i) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [735-asteroid-collision](./735-asteroid-collision) |
@@ -902,6 +904,7 @@
 | [3805-maximize-active-section-with-trade-i](./3805-maximize-active-section-with-trade-i) |
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | [3812-smallest-palindromic-rearrangement-i](./3812-smallest-palindromic-rearrangement-i) |
+| [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
