@@ -83,6 +83,7 @@
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
 | [4116-minimum-moves-to-equal-array-elements-iii](./4116-minimum-moves-to-equal-array-elements-iii) |
+| [4162-minimum-number-of-operations-to-have-distinct-elements](./4162-minimum-number-of-operations-to-have-distinct-elements) |
 | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](./4284-smallest-stable-index-i) |
@@ -518,6 +519,7 @@
 | [389-find-the-difference](./389-find-the-difference) |
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
+| [4162-minimum-number-of-operations-to-have-distinct-elements](./4162-minimum-number-of-operations-to-have-distinct-elements) |
 | [4321-digit-frequency-score](./4321-digit-frequency-score) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | [4415-count-values-with-equally-spaced-occurrences-i](./4415-count-values-with-equally-spaced-occurrences-i) |
