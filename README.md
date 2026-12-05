@@ -169,6 +169,7 @@
 | :--- |
 | [108-convert-sorted-array-to-binary-search-tree](./108-convert-sorted-array-to-binary-search-tree) |
 | [109-convert-sorted-list-to-binary-search-tree](./109-convert-sorted-list-to-binary-search-tree) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 | [98-validate-binary-search-tree](./98-validate-binary-search-tree) |
 
 
@@ -186,6 +187,7 @@
 | [129-sum-root-to-leaf-numbers](./129-sum-root-to-leaf-numbers) |
 | [226-invert-binary-tree](./226-invert-binary-tree) |
 | [236-lowest-common-ancestor-of-a-binary-tree](./236-lowest-common-ancestor-of-a-binary-tree) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 | [98-validate-binary-search-tree](./98-validate-binary-search-tree) |
 
 
@@ -313,6 +315,7 @@
 | :--- |
 | [1477-product-of-the-last-k-numbers](./1477-product-of-the-last-k-numbers) |
 | [1582-design-browser-history](./1582-design-browser-history) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 
 
 ## Database
@@ -375,6 +378,7 @@
 | [1582-design-browser-history](./1582-design-browser-history) |
 | [1708-design-parking-system](./1708-design-parking-system) |
 | [380-insert-delete-getrandom-o1](./380-insert-delete-getrandom-o1) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 
 
 ## Directed Acyclic Graph
@@ -551,6 +555,7 @@
 | [1574-maximum-product-of-two-elements-in-an-array](./1574-maximum-product-of-two-elements-in-an-array) |
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
 | [23-merge-k-sorted-lists](./23-merge-k-sorted-lists) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 
 
 ## Impartial Game
@@ -999,6 +1004,7 @@
 | [129-sum-root-to-leaf-numbers](./129-sum-root-to-leaf-numbers) |
 | [226-invert-binary-tree](./226-invert-binary-tree) |
 | [236-lowest-common-ancestor-of-a-binary-tree](./236-lowest-common-ancestor-of-a-binary-tree) |
+| [789-kth-largest-element-in-a-stream](./789-kth-largest-element-in-a-stream) |
 | [98-validate-binary-search-tree](./98-validate-binary-search-tree) |
 
 
