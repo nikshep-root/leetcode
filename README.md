@@ -321,6 +321,7 @@
 | [1301-reformat-department-table](./1301-reformat-department-table) |
 | [176-second-highest-salary](./176-second-highest-salary) |
 | [178-rank-scores](./178-rank-scores) |
+| [180-consecutive-numbers](./180-consecutive-numbers) |
 | [181-employees-earning-more-than-their-managers](./181-employees-earning-more-than-their-managers) |
 | [182-duplicate-emails](./182-duplicate-emails) |
 | [183-customers-who-never-order](./183-customers-who-never-order) |
