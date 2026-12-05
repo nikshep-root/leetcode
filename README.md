@@ -513,6 +513,7 @@
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
+| [3412-permutation-difference-between-two-strings](./3412-permutation-difference-between-two-strings) |
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
 | [3705-find-the-largest-almost-missing-integer](./3705-find-the-largest-almost-missing-integer) |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
@@ -903,6 +904,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](./3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3194-find-words-containing-character](./3194-find-words-containing-character) |
 | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
+| [3412-permutation-difference-between-two-strings](./3412-permutation-difference-between-two-strings) |
 | [344-reverse-string](./344-reverse-string) |
 | [3805-maximize-active-section-with-trade-i](./3805-maximize-active-section-with-trade-i) |
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
