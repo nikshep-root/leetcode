@@ -328,6 +328,7 @@
 | [184-department-highest-salary](./184-department-highest-salary) |
 | [1908-recyclable-and-low-fat-products](./1908-recyclable-and-low-fat-products) |
 | [196-delete-duplicate-emails](./196-delete-duplicate-emails) |
+| [197-rising-temperature](./197-rising-temperature) |
 | [570-managers-with-at-least-5-direct-reports](./570-managers-with-at-least-5-direct-reports) |
 | [586-customer-placing-the-largest-number-of-orders](./586-customer-placing-the-largest-number-of-orders) |
 | [596-classes-with-at-least-5-students](./596-classes-with-at-least-5-students) |
