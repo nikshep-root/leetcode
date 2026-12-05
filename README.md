@@ -118,6 +118,7 @@
 | [748-largest-number-at-least-twice-of-others](./748-largest-number-at-least-twice-of-others) |
 | [777-toeplitz-matrix](./777-toeplitz-matrix) |
 | [80-remove-duplicates-from-sorted-array-ii](./80-remove-duplicates-from-sorted-array-ii) |
+| [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
 | [909-stone-game](./909-stone-game) |
 | [917-boats-to-save-people](./917-boats-to-save-people) |
 | [921-spiral-matrix-iii](./921-spiral-matrix-iii) |
@@ -683,6 +684,7 @@
 | :--- |
 | [496-next-greater-element-i](./496-next-greater-element-i) |
 | [739-daily-temperatures](./739-daily-temperatures) |
+| [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
 
 
 ## Nim Game
@@ -763,6 +765,13 @@
 | [380-insert-delete-getrandom-o1](./380-insert-delete-getrandom-o1) |
 | [903-implement-rand10-using-rand7](./903-implement-rand10-using-rand7) |
 | [915-generate-random-point-in-a-circle](./915-generate-random-point-in-a-circle) |
+
+
+## Range Minimum/Maximum Query
+
+| Problem Folder |
+| :--- |
+| [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
 
 
 ## Recursion
@@ -898,6 +907,7 @@
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [735-asteroid-collision](./735-asteroid-collision) |
 | [739-daily-temperatures](./739-daily-temperatures) |
+| [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
 | [886-score-of-parentheses](./886-score-of-parentheses) |
 | [957-minimum-add-to-make-parentheses-valid](./957-minimum-add-to-make-parentheses-valid) |
 
