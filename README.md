@@ -113,6 +113,7 @@
 | [628-maximum-product-of-three-numbers](./628-maximum-product-of-three-numbers) |
 | [643-maximum-average-subarray-i](./643-maximum-average-subarray-i) |
 | [695-max-area-of-island](./695-max-area-of-island) |
+| [724-find-pivot-index](./724-find-pivot-index) |
 | [735-asteroid-collision](./735-asteroid-collision) |
 | [739-daily-temperatures](./739-daily-temperatures) |
 | [748-largest-number-at-least-twice-of-others](./748-largest-number-at-least-twice-of-others) |
@@ -734,6 +735,7 @@
 | [4285-smallest-stable-index-ii](./4285-smallest-stable-index-ii) |
 | [4323-count-subarrays-with-even-odd-ratio-i](./4323-count-subarrays-with-even-odd-ratio-i) |
 | [4412-count-good-cyclic-rotations](./4412-count-good-cyclic-rotations) |
+| [724-find-pivot-index](./724-find-pivot-index) |
 
 
 ## Probability and Statistics
