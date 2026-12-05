@@ -332,6 +332,7 @@
 | [570-managers-with-at-least-5-direct-reports](./570-managers-with-at-least-5-direct-reports) |
 | [586-customer-placing-the-largest-number-of-orders](./586-customer-placing-the-largest-number-of-orders) |
 | [596-classes-with-at-least-5-students](./596-classes-with-at-least-5-students) |
+| [601-human-traffic-of-stadium](./601-human-traffic-of-stadium) |
 | [607-sales-person](./607-sales-person) |
 | [627-swap-sex-of-employees](./627-swap-sex-of-employees) |
 
