@@ -4,6 +4,7 @@
 
 | Problem Folder |
 | :--- |
+| [1001-n-repeated-element-in-size-2n-array](./1001-n-repeated-element-in-size-2n-array) |
 | [1019-squares-of-a-sorted-array](./1019-squares-of-a-sorted-array) |
 | [1036-rotting-oranges](./1036-rotting-oranges) |
 | [1046-max-consecutive-ones-iii](./1046-max-consecutive-ones-iii) |
@@ -506,6 +507,7 @@
 
 | Problem Folder |
 | :--- |
+| [1001-n-repeated-element-in-size-2n-array](./1001-n-repeated-element-in-size-2n-array) |
 | [128-longest-consecutive-sequence](./128-longest-consecutive-sequence) |
 | [142-linked-list-cycle-ii](./142-linked-list-cycle-ii) |
 | [1459-apply-discount-every-n-orders](./1459-apply-discount-every-n-orders) |
@@ -713,6 +715,7 @@
 
 | Problem Folder |
 | :--- |
+| [1001-n-repeated-element-in-size-2n-array](./1001-n-repeated-element-in-size-2n-array) |
 | [164-maximum-gap](./164-maximum-gap) |
 
 
