@@ -49,6 +49,7 @@
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
+| [2342-minimum-average-difference](./2342-minimum-average-difference) |
 | [238-product-of-array-except-self](./238-product-of-array-except-self) |
 | [2411-spiral-matrix-iv](./2411-spiral-matrix-iv) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -729,6 +730,7 @@
 | [1631-number-of-sub-arrays-with-odd-sum](./1631-number-of-sub-arrays-with-odd-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](./1776-minimum-operations-to-reduce-x-to-zero) |
 | [209-minimum-size-subarray-sum](./209-minimum-size-subarray-sum) |
+| [2342-minimum-average-difference](./2342-minimum-average-difference) |
 | [238-product-of-array-except-self](./238-product-of-array-except-self) |
 | [3311-ant-on-the-boundary](./3311-ant-on-the-boundary) |
 | [3427-special-array-ii](./3427-special-array-ii) |
