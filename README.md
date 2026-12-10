@@ -51,6 +51,7 @@
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
 | [2342-minimum-average-difference](./2342-minimum-average-difference) |
 | [238-product-of-array-except-self](./238-product-of-array-except-self) |
+| [2388-replace-elements-in-an-array](./2388-replace-elements-in-an-array) |
 | [2411-spiral-matrix-iv](./2411-spiral-matrix-iv) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [26-remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array) |
@@ -522,6 +523,7 @@
 | [202-happy-number](./202-happy-number) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
+| [2388-replace-elements-in-an-array](./2388-replace-elements-in-an-array) |
 | [242-valid-anagram](./242-valid-anagram) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2954-maximum-sum-of-almost-unique-subarray](./2954-maximum-sum-of-almost-unique-subarray) |
@@ -818,6 +820,7 @@
 | [2197-decode-the-slanted-ciphertext](./2197-decode-the-slanted-ciphertext) |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
 | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](./2388-replace-elements-in-an-array) |
 | [2411-spiral-matrix-iv](./2411-spiral-matrix-iv) |
 | [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
 | [3311-ant-on-the-boundary](./3311-ant-on-the-boundary) |
