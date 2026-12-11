@@ -120,6 +120,7 @@
 | [735-asteroid-collision](./735-asteroid-collision) |
 | [739-daily-temperatures](./739-daily-temperatures) |
 | [748-largest-number-at-least-twice-of-others](./748-largest-number-at-least-twice-of-others) |
+| [75-sort-colors](./75-sort-colors) |
 | [777-toeplitz-matrix](./777-toeplitz-matrix) |
 | [80-remove-duplicates-from-sorted-array-ii](./80-remove-duplicates-from-sorted-array-ii) |
 | [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
@@ -266,6 +267,7 @@
 | Problem Folder |
 | :--- |
 | [1137-height-checker](./1137-height-checker) |
+| [75-sort-colors](./75-sort-colors) |
 
 
 ## Bucket Sort
@@ -760,6 +762,13 @@
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
 
 
+## Quicksort
+
+| Problem Folder |
+| :--- |
+| [75-sort-colors](./75-sort-colors) |
+
+
 ## Radix Sort
 
 | Problem Folder |
@@ -896,6 +905,7 @@
 | [561-array-partition](./561-array-partition) |
 | [628-maximum-product-of-three-numbers](./628-maximum-product-of-three-numbers) |
 | [748-largest-number-at-least-twice-of-others](./748-largest-number-at-least-twice-of-others) |
+| [75-sort-colors](./75-sort-colors) |
 | [917-boats-to-save-people](./917-boats-to-save-people) |
 | [941-sort-array-by-parity](./941-sort-array-by-parity) |
 
@@ -1051,6 +1061,7 @@
 | [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [541-reverse-string-ii](./541-reverse-string-ii) |
 | [567-permutation-in-string](./567-permutation-in-string) |
+| [75-sort-colors](./75-sort-colors) |
 | [80-remove-duplicates-from-sorted-array-ii](./80-remove-duplicates-from-sorted-array-ii) |
 | [917-boats-to-save-people](./917-boats-to-save-people) |
 | [941-sort-array-by-parity](./941-sort-array-by-parity) |
