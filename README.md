@@ -114,6 +114,7 @@
 | [561-array-partition](./561-array-partition) |
 | [605-can-place-flowers](./605-can-place-flowers) |
 | [628-maximum-product-of-three-numbers](./628-maximum-product-of-three-numbers) |
+| [63-unique-paths-ii](./63-unique-paths-ii) |
 | [64-minimum-path-sum](./64-minimum-path-sum) |
 | [643-maximum-average-subarray-i](./643-maximum-average-subarray-i) |
 | [695-max-area-of-island](./695-max-area-of-island) |
@@ -427,6 +428,7 @@
 | [1631-number-of-sub-arrays-with-odd-sum](./1631-number-of-sub-arrays-with-odd-sum) |
 | [53-maximum-subarray](./53-maximum-subarray) |
 | [62-unique-paths](./62-unique-paths) |
+| [63-unique-paths-ii](./63-unique-paths-ii) |
 | [64-minimum-path-sum](./64-minimum-path-sum) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [909-stone-game](./909-stone-game) |
@@ -670,6 +672,7 @@
 | [48-rotate-image](./48-rotate-image) |
 | [498-diagonal-traverse](./498-diagonal-traverse) |
 | [54-spiral-matrix](./54-spiral-matrix) |
+| [63-unique-paths-ii](./63-unique-paths-ii) |
 | [64-minimum-path-sum](./64-minimum-path-sum) |
 | [695-max-area-of-island](./695-max-area-of-island) |
 | [777-toeplitz-matrix](./777-toeplitz-matrix) |
