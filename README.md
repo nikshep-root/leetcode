@@ -283,6 +283,7 @@
 | Problem Folder |
 | :--- |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
+| [62-unique-paths](./62-unique-paths) |
 
 
 ## Concurrency
@@ -425,6 +426,7 @@
 | [1362-airplane-seat-assignment-probability](./1362-airplane-seat-assignment-probability) |
 | [1631-number-of-sub-arrays-with-odd-sum](./1631-number-of-sub-arrays-with-odd-sum) |
 | [53-maximum-subarray](./53-maximum-subarray) |
+| [62-unique-paths](./62-unique-paths) |
 | [64-minimum-path-sum](./64-minimum-path-sum) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [909-stone-game](./909-stone-game) |
@@ -640,6 +642,7 @@
 | [4321-digit-frequency-score](./4321-digit-frequency-score) |
 | [453-minimum-moves-to-equal-array-elements](./453-minimum-moves-to-equal-array-elements) |
 | [48-rotate-image](./48-rotate-image) |
+| [62-unique-paths](./62-unique-paths) |
 | [628-maximum-product-of-three-numbers](./628-maximum-product-of-three-numbers) |
 | [7-reverse-integer](./7-reverse-integer) |
 | [866-rectangle-overlap](./866-rectangle-overlap) |
