@@ -132,6 +132,7 @@
 | [932-monotonic-array](./932-monotonic-array) |
 | [940-fruit-into-baskets](./940-fruit-into-baskets) |
 | [941-sort-array-by-parity](./941-sort-array-by-parity) |
+| [967-minimum-falling-path-sum](./967-minimum-falling-path-sum) |
 | [990-verifying-an-alien-dictionary](./990-verifying-an-alien-dictionary) |
 
 
@@ -432,6 +433,7 @@
 | [64-minimum-path-sum](./64-minimum-path-sum) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [909-stone-game](./909-stone-game) |
+| [967-minimum-falling-path-sum](./967-minimum-falling-path-sum) |
 
 
 ## Enumeration
@@ -677,6 +679,7 @@
 | [695-max-area-of-island](./695-max-area-of-island) |
 | [777-toeplitz-matrix](./777-toeplitz-matrix) |
 | [921-spiral-matrix-iii](./921-spiral-matrix-iii) |
+| [967-minimum-falling-path-sum](./967-minimum-falling-path-sum) |
 
 
 ## Merge Sort
