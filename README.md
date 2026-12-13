@@ -45,6 +45,7 @@
 | [2144-maximum-difference-between-increasing-elements](./2144-maximum-difference-between-increasing-elements) |
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
+| [221-maximal-square](./221-maximal-square) |
 | [2212-removing-minimum-and-maximum-from-array](./2212-removing-minimum-and-maximum-from-array) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
@@ -427,6 +428,7 @@
 | [123-best-time-to-buy-and-sell-stock-iii](./123-best-time-to-buy-and-sell-stock-iii) |
 | [1362-airplane-seat-assignment-probability](./1362-airplane-seat-assignment-probability) |
 | [1631-number-of-sub-arrays-with-odd-sum](./1631-number-of-sub-arrays-with-odd-sum) |
+| [221-maximal-square](./221-maximal-square) |
 | [53-maximum-subarray](./53-maximum-subarray) |
 | [62-unique-paths](./62-unique-paths) |
 | [63-unique-paths-ii](./63-unique-paths-ii) |
@@ -667,6 +669,7 @@
 | [1677-matrix-diagonal-sum](./1677-matrix-diagonal-sum) |
 | [1791-richest-customer-wealth](./1791-richest-customer-wealth) |
 | [200-number-of-islands](./200-number-of-islands) |
+| [221-maximal-square](./221-maximal-square) |
 | [2411-spiral-matrix-iv](./2411-spiral-matrix-iv) |
 | [363-max-sum-of-rectangle-no-larger-than-k](./363-max-sum-of-rectangle-no-larger-than-k) |
 | [3823-count-islands-with-total-value-divisible-by-k](./3823-count-islands-with-total-value-divisible-by-k) |
