@@ -599,7 +599,6 @@
 | [114-flatten-binary-tree-to-linked-list](./114-flatten-binary-tree-to-linked-list) |
 | [142-linked-list-cycle-ii](./142-linked-list-cycle-ii) |
 | [1582-design-browser-history](./1582-design-browser-history) |
-| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [206-reverse-linked-list](./206-reverse-linked-list) |
 | [21-merge-two-sorted-lists](./21-merge-two-sorted-lists) |
 | [2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](./2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -811,7 +810,6 @@
 
 | Problem Folder |
 | :--- |
-| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [206-reverse-linked-list](./206-reverse-linked-list) |
 | [21-merge-two-sorted-lists](./21-merge-two-sorted-lists) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
@@ -991,6 +989,7 @@
 | [49-group-anagrams](./49-group-anagrams) |
 | [541-reverse-string-ii](./541-reverse-string-ii) |
 | [567-permutation-in-string](./567-permutation-in-string) |
+| [6-zigzag-conversion](./6-zigzag-conversion) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
 | [782-jewels-and-stones](./782-jewels-and-stones) |
 | [812-rotate-string](./812-rotate-string) |
@@ -1087,6 +1086,7 @@
 
 | Problem Folder |
 | :--- |
+| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [4342-create-grid-with-exactly-one-path](./4342-create-grid-with-exactly-one-path) |
 | [4391-count-subarrays-with-loose-bounds](./4391-count-subarrays-with-loose-bounds) |
 | [4430-minimum-deletions-to-make-array-sharp](./4430-minimum-deletions-to-make-array-sharp) |
