@@ -58,6 +58,7 @@
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [26-remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
+| [2634-minimum-common-value](./2634-minimum-common-value) |
 | [27-remove-element](./27-remove-element) |
 | [2706-minimum-score-by-changing-two-elements](./2706-minimum-score-by-changing-two-elements) |
 | [283-move-zeroes](./283-move-zeroes) |
@@ -167,6 +168,7 @@
 | [209-minimum-size-subarray-sum](./209-minimum-size-subarray-sum) |
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
+| [2634-minimum-common-value](./2634-minimum-common-value) |
 | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | [3427-special-array-ii](./3427-special-array-ii) |
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
@@ -540,6 +542,7 @@
 | [2388-replace-elements-in-an-array](./2388-replace-elements-in-an-array) |
 | [242-valid-anagram](./242-valid-anagram) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2634-minimum-common-value](./2634-minimum-common-value) |
 | [2954-maximum-sum-of-almost-unique-subarray](./2954-maximum-sum-of-almost-unique-subarray) |
 | [3-longest-substring-without-repeating-characters](./3-longest-substring-without-repeating-characters) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](./3163-subarrays-distinct-element-sum-of-squares-i) |
@@ -1069,6 +1072,7 @@
 | [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | [202-happy-number](./202-happy-number) |
 | [26-remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array) |
+| [2634-minimum-common-value](./2634-minimum-common-value) |
 | [27-remove-element](./27-remove-element) |
 | [283-move-zeroes](./283-move-zeroes) |
 | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
