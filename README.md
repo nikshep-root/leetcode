@@ -33,6 +33,7 @@
 | [1631-number-of-sub-arrays-with-odd-sum](./1631-number-of-sub-arrays-with-odd-sum) |
 | [1635-number-of-good-pairs](./1635-number-of-good-pairs) |
 | [164-maximum-gap](./164-maximum-gap) |
+| [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | [1675-magnetic-force-between-two-balls](./1675-magnetic-force-between-two-balls) |
 | [1677-matrix-diagonal-sum](./1677-matrix-diagonal-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](./1776-minimum-operations-to-reduce-x-to-zero) |
@@ -160,6 +161,7 @@
 | [1056-capacity-to-ship-packages-within-d-days](./1056-capacity-to-ship-packages-within-d-days) |
 | [1335-maximum-candies-allocated-to-k-children](./1335-maximum-candies-allocated-to-k-children) |
 | [1486-find-the-distance-value-between-two-arrays](./1486-find-the-distance-value-between-two-arrays) |
+| [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | [1675-magnetic-force-between-two-balls](./1675-magnetic-force-between-two-balls) |
 | [1776-minimum-operations-to-reduce-x-to-zero](./1776-minimum-operations-to-reduce-x-to-zero) |
 | [209-minimum-size-subarray-sum](./209-minimum-size-subarray-sum) |
@@ -599,6 +601,7 @@
 | [114-flatten-binary-tree-to-linked-list](./114-flatten-binary-tree-to-linked-list) |
 | [142-linked-list-cycle-ii](./142-linked-list-cycle-ii) |
 | [1582-design-browser-history](./1582-design-browser-history) |
+| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [206-reverse-linked-list](./206-reverse-linked-list) |
 | [21-merge-two-sorted-lists](./21-merge-two-sorted-lists) |
 | [2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](./2182-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -810,6 +813,7 @@
 
 | Problem Folder |
 | :--- |
+| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [206-reverse-linked-list](./206-reverse-linked-list) |
 | [21-merge-two-sorted-lists](./21-merge-two-sorted-lists) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
@@ -1062,6 +1066,7 @@
 | [125-valid-palindrome](./125-valid-palindrome) |
 | [142-linked-list-cycle-ii](./142-linked-list-cycle-ii) |
 | [1486-find-the-distance-value-between-two-arrays](./1486-find-the-distance-value-between-two-arrays) |
+| [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | [202-happy-number](./202-happy-number) |
 | [26-remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array) |
 | [27-remove-element](./27-remove-element) |
@@ -1086,7 +1091,6 @@
 
 | Problem Folder |
 | :--- |
-| [203-remove-linked-list-elements](./203-remove-linked-list-elements) |
 | [4342-create-grid-with-exactly-one-path](./4342-create-grid-with-exactly-one-path) |
 | [4391-count-subarrays-with-loose-bounds](./4391-count-subarrays-with-loose-bounds) |
 | [4430-minimum-deletions-to-make-array-sharp](./4430-minimum-deletions-to-make-array-sharp) |
