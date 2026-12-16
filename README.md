@@ -49,6 +49,7 @@
 | [221-maximal-square](./221-maximal-square) |
 | [2212-removing-minimum-and-maximum-from-array](./2212-removing-minimum-and-maximum-from-array) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
+| [2248-minimum-cost-of-buying-candies-with-discount](./2248-minimum-cost-of-buying-candies-with-discount) |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
 | [2342-minimum-average-difference](./2342-minimum-average-difference) |
@@ -508,6 +509,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](./1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
 | [2212-removing-minimum-and-maximum-from-array](./2212-removing-minimum-and-maximum-from-array) |
+| [2248-minimum-cost-of-buying-candies-with-discount](./2248-minimum-cost-of-buying-candies-with-discount) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
 | [2706-minimum-score-by-changing-two-elements](./2706-minimum-score-by-changing-two-elements) |
 | [4078-maximum-alternating-sum-of-squares](./4078-maximum-alternating-sum-of-squares) |
@@ -907,6 +909,7 @@
 | [1777-determine-if-two-strings-are-close](./1777-determine-if-two-strings-are-close) |
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
+| [2248-minimum-cost-of-buying-candies-with-discount](./2248-minimum-cost-of-buying-candies-with-discount) |
 | [242-valid-anagram](./242-valid-anagram) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
 | [2706-minimum-score-by-changing-two-elements](./2706-minimum-score-by-changing-two-elements) |
