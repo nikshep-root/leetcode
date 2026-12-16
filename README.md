@@ -647,6 +647,7 @@
 | [3918-check-divisibility-by-digit-sum-and-product](./3918-check-divisibility-by-digit-sum-and-product) |
 | [4084-maximize-sum-of-squares-of-digits](./4084-maximize-sum-of-squares-of-digits) |
 | [4116-minimum-moves-to-equal-array-elements-iii](./4116-minimum-moves-to-equal-array-elements-iii) |
+| [412-fizz-buzz](./412-fizz-buzz) |
 | [4147-minimum-cost-to-acquire-required-items](./4147-minimum-cost-to-acquire-required-items) |
 | [4245-count-commas-in-range](./4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](./4248-count-commas-in-range-ii) |
@@ -860,6 +861,7 @@
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
+| [412-fizz-buzz](./412-fizz-buzz) |
 | [4384-elevator-requests-i](./4384-elevator-requests-i) |
 | [498-diagonal-traverse](./498-diagonal-traverse) |
 | [54-spiral-matrix](./54-spiral-matrix) |
@@ -990,6 +992,7 @@
 | [3812-smallest-palindromic-rearrangement-i](./3812-smallest-palindromic-rearrangement-i) |
 | [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [389-find-the-difference](./389-find-the-difference) |
+| [412-fizz-buzz](./412-fizz-buzz) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
