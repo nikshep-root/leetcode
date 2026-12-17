@@ -339,6 +339,7 @@
 
 | Problem Folder |
 | :--- |
+| [1153-product-sales-analysis-i](./1153-product-sales-analysis-i) |
 | [1301-reformat-department-table](./1301-reformat-department-table) |
 | [1509-replace-employee-id-with-the-unique-identifier](./1509-replace-employee-id-with-the-unique-identifier) |
 | [176-second-highest-salary](./176-second-highest-salary) |
