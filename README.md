@@ -340,6 +340,7 @@
 | Problem Folder |
 | :--- |
 | [1301-reformat-department-table](./1301-reformat-department-table) |
+| [1509-replace-employee-id-with-the-unique-identifier](./1509-replace-employee-id-with-the-unique-identifier) |
 | [176-second-highest-salary](./176-second-highest-salary) |
 | [178-rank-scores](./178-rank-scores) |
 | [180-consecutive-numbers](./180-consecutive-numbers) |
