@@ -1117,6 +1117,7 @@
 | [4456-last-visited-cell-in-a-directional-grid](./4456-last-visited-cell-in-a-directional-grid) |
 | [4482-assign-umbrella-on-rainy-days](./4482-assign-umbrella-on-rainy-days) |
 | [4487-find-the-mirror-exception](./4487-find-the-mirror-exception) |
+| [4502-sum-of-subarray-extremum-ratios-i](./4502-sum-of-subarray-extremum-ratios-i) |
 
 
 ## Union-Find
