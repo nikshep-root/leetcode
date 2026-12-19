@@ -43,6 +43,7 @@
 | [2048-build-array-from-permutation](./2048-build-array-from-permutation) |
 | [2058-concatenation-of-array](./2058-concatenation-of-array) |
 | [209-minimum-size-subarray-sum](./209-minimum-size-subarray-sum) |
+| [2093-check-if-string-is-a-prefix-of-array](./2093-check-if-string-is-a-prefix-of-array) |
 | [2144-maximum-difference-between-increasing-elements](./2144-maximum-difference-between-increasing-elements) |
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
@@ -977,6 +978,7 @@
 | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
 | [20-valid-parentheses](./20-valid-parentheses) |
+| [2093-check-if-string-is-a-prefix-of-array](./2093-check-if-string-is-a-prefix-of-array) |
 | [2197-decode-the-slanted-ciphertext](./2197-decode-the-slanted-ciphertext) |
 | [2243-check-if-all-as-appears-before-all-bs](./2243-check-if-all-as-appears-before-all-bs) |
 | [2304-cells-in-a-range-on-an-excel-sheet](./2304-cells-in-a-range-on-an-excel-sheet) |
@@ -1080,6 +1082,7 @@
 | [1486-find-the-distance-value-between-two-arrays](./1486-find-the-distance-value-between-two-arrays) |
 | [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | [202-happy-number](./202-happy-number) |
+| [2093-check-if-string-is-a-prefix-of-array](./2093-check-if-string-is-a-prefix-of-array) |
 | [26-remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array) |
 | [2634-minimum-common-value](./2634-minimum-common-value) |
 | [27-remove-element](./27-remove-element) |
