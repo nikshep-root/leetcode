@@ -50,6 +50,7 @@
 | [221-maximal-square](./221-maximal-square) |
 | [2212-removing-minimum-and-maximum-from-array](./2212-removing-minimum-and-maximum-from-array) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
+| [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | [2248-minimum-cost-of-buying-candies-with-discount](./2248-minimum-cost-of-buying-candies-with-discount) |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array) |
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
@@ -717,6 +718,7 @@
 
 | Problem Folder |
 | :--- |
+| [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | [496-next-greater-element-i](./496-next-greater-element-i) |
 | [739-daily-temperatures](./739-daily-temperatures) |
 | [84-largest-rectangle-in-histogram](./84-largest-rectangle-in-histogram) |
@@ -951,6 +953,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](./1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | [20-valid-parentheses](./20-valid-parentheses) |
+| [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [496-next-greater-element-i](./496-next-greater-element-i) |
 | [678-valid-parenthesis-string](./678-valid-parenthesis-string) |
