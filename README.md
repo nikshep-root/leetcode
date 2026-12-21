@@ -26,6 +26,7 @@
 | [1464-reduce-array-size-to-the-half](./1464-reduce-array-size-to-the-half) |
 | [1477-product-of-the-last-k-numbers](./1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](./1486-find-the-distance-value-between-two-arrays) |
+| [1505-create-target-array-in-the-given-order](./1505-create-target-array-in-the-given-order) |
 | [1538-maximum-points-you-can-obtain-from-cards](./1538-maximum-points-you-can-obtain-from-cards) |
 | [1574-maximum-product-of-two-elements-in-an-array](./1574-maximum-product-of-two-elements-in-an-array) |
 | [1580-shuffle-the-array](./1580-shuffle-the-array) |
@@ -852,6 +853,7 @@
 
 | Problem Folder |
 | :--- |
+| [1505-create-target-array-in-the-given-order](./1505-create-target-array-in-the-given-order) |
 | [1708-design-parking-system](./1708-design-parking-system) |
 | [2048-build-array-from-permutation](./2048-build-array-from-permutation) |
 | [2058-concatenation-of-array](./2058-concatenation-of-array) |
