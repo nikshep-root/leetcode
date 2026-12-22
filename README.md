@@ -318,6 +318,7 @@
 | [1890-sum-of-beauty-of-all-substrings](./1890-sum-of-beauty-of-all-substrings) |
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
 | [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 
 
 ## Counting Sort
@@ -518,6 +519,7 @@
 | [2248-minimum-cost-of-buying-candies-with-discount](./2248-minimum-cost-of-buying-candies-with-discount) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
 | [2706-minimum-score-by-changing-two-elements](./2706-minimum-score-by-changing-two-elements) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](./4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](./4084-maximize-sum-of-squares-of-digits) |
 | [4147-minimum-cost-to-acquire-required-items](./4147-minimum-cost-to-acquire-required-items) |
@@ -562,6 +564,7 @@
 | [3705-find-the-largest-almost-missing-integer](./3705-find-the-largest-almost-missing-integer) |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
 | [380-insert-delete-getrandom-o1](./380-insert-delete-getrandom-o1) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
@@ -928,6 +931,7 @@
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
 | [3812-smallest-palindromic-rearrangement-i](./3812-smallest-palindromic-rearrangement-i) |
 | [3859-maximum-product-of-two-digits](./3859-maximum-product-of-two-digits) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [4078-maximum-alternating-sum-of-squares](./4078-maximum-alternating-sum-of-squares) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
@@ -1001,6 +1005,7 @@
 | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | [3812-smallest-palindromic-rearrangement-i](./3812-smallest-palindromic-rearrangement-i) |
 | [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [389-find-the-difference](./389-find-the-difference) |
 | [412-fizz-buzz](./412-fizz-buzz) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
