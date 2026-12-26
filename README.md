@@ -98,6 +98,7 @@
 | [4107-find-missing-elements](./4107-find-missing-elements) |
 | [4116-minimum-moves-to-equal-array-elements-iii](./4116-minimum-moves-to-equal-array-elements-iii) |
 | [4162-minimum-number-of-operations-to-have-distinct-elements](./4162-minimum-number-of-operations-to-have-distinct-elements) |
+| [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](./4284-smallest-stable-index-i) |
@@ -570,6 +571,7 @@
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
 | [4162-minimum-number-of-operations-to-have-distinct-elements](./4162-minimum-number-of-operations-to-have-distinct-elements) |
+| [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | [4321-digit-frequency-score](./4321-digit-frequency-score) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | [4415-count-values-with-equally-spaced-occurrences-i](./4415-count-values-with-equally-spaced-occurrences-i) |
@@ -875,6 +877,7 @@
 | [3860-resulting-string-after-adjacent-removals](./3860-resulting-string-after-adjacent-removals) |
 | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | [412-fizz-buzz](./412-fizz-buzz) |
+| [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | [4384-elevator-requests-i](./4384-elevator-requests-i) |
 | [498-diagonal-traverse](./498-diagonal-traverse) |
 | [54-spiral-matrix](./54-spiral-matrix) |
@@ -937,6 +940,7 @@
 | [389-find-the-difference](./389-find-the-difference) |
 | [4078-maximum-alternating-sum-of-squares](./4078-maximum-alternating-sum-of-squares) |
 | [4107-find-missing-elements](./4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | [4363-minimum-total-price-after-applying-discounts](./4363-minimum-total-price-after-applying-discounts) |
 | [4418-number-of-intersecting-interval-pairs-i](./4418-number-of-intersecting-interval-pairs-i) |
 | [442-find-all-duplicates-in-an-array](./442-find-all-duplicates-in-an-array) |
