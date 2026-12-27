@@ -666,6 +666,7 @@
 | [4248-count-commas-in-range-ii](./4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](./4275-traffic-signal-color) |
 | [4321-digit-frequency-score](./4321-digit-frequency-score) |
 | [453-minimum-moves-to-equal-array-elements](./453-minimum-moves-to-equal-array-elements) |
 | [48-rotate-image](./48-rotate-image) |
@@ -878,6 +879,7 @@
 | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | [412-fizz-buzz](./412-fizz-buzz) |
 | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](./4275-traffic-signal-color) |
 | [4384-elevator-requests-i](./4384-elevator-requests-i) |
 | [498-diagonal-traverse](./498-diagonal-traverse) |
 | [54-spiral-matrix](./54-spiral-matrix) |
@@ -1016,6 +1018,7 @@
 | [412-fizz-buzz](./412-fizz-buzz) |
 | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](./4275-traffic-signal-color) |
 | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | [4381-check-ascii-palindromic](./4381-check-ascii-palindromic) |
 | [4411-count-rotations-with-exactly-k-equal-adjacent-pairs](./4411-count-rotations-with-exactly-k-equal-adjacent-pairs) |
