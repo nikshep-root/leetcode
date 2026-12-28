@@ -1139,6 +1139,7 @@
 | [4489-count-subarrays-with-exactly-two-equal-endpoints](./4489-count-subarrays-with-exactly-two-equal-endpoints) |
 | [4502-sum-of-subarray-extremum-ratios-i](./4502-sum-of-subarray-extremum-ratios-i) |
 | [4510-total-character-score](./4510-total-character-score) |
+| [4516-maximum-reachable-level](./4516-maximum-reachable-level) |
 
 
 ## Union-Find
