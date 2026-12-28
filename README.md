@@ -1137,6 +1137,7 @@
 | [4482-assign-umbrella-on-rainy-days](./4482-assign-umbrella-on-rainy-days) |
 | [4487-find-the-mirror-exception](./4487-find-the-mirror-exception) |
 | [4489-count-subarrays-with-exactly-two-equal-endpoints](./4489-count-subarrays-with-exactly-two-equal-endpoints) |
+| [4490-permutation-difference-between-two-strings-ii](./4490-permutation-difference-between-two-strings-ii) |
 | [4502-sum-of-subarray-extremum-ratios-i](./4502-sum-of-subarray-extremum-ratios-i) |
 | [4510-total-character-score](./4510-total-character-score) |
 | [4516-maximum-reachable-level](./4516-maximum-reachable-level) |
