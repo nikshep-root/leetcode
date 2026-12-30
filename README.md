@@ -47,6 +47,7 @@
 | [2093-check-if-string-is-a-prefix-of-array](./2093-check-if-string-is-a-prefix-of-array) |
 | [2144-maximum-difference-between-increasing-elements](./2144-maximum-difference-between-increasing-elements) |
 | [215-kth-largest-element-in-an-array](./215-kth-largest-element-in-an-array) |
+| [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
 | [221-maximal-square](./221-maximal-square) |
 | [2212-removing-minimum-and-maximum-from-array](./2212-removing-minimum-and-maximum-from-array) |
@@ -319,6 +320,7 @@
 | [1777-determine-if-two-strings-are-close](./1777-determine-if-two-strings-are-close) |
 | [1890-sum-of-beauty-of-all-substrings](./1890-sum-of-beauty-of-all-substrings) |
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
+| [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | [3220-count-tested-devices-after-test-operations](./3220-count-tested-devices-after-test-operations) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 
@@ -549,6 +551,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](./1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
 | [202-happy-number](./202-happy-number) |
+| [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | [2215-finding-3-digit-even-numbers](./2215-finding-3-digit-even-numbers) |
 | [2338-minimum-consecutive-cards-to-pick-up](./2338-minimum-consecutive-cards-to-pick-up) |
 | [2388-replace-elements-in-an-array](./2388-replace-elements-in-an-array) |
@@ -996,6 +999,7 @@
 | [1987-substrings-of-size-three-with-distinct-characters](./1987-substrings-of-size-three-with-distinct-characters) |
 | [20-valid-parentheses](./20-valid-parentheses) |
 | [2093-check-if-string-is-a-prefix-of-array](./2093-check-if-string-is-a-prefix-of-array) |
+| [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | [2197-decode-the-slanted-ciphertext](./2197-decode-the-slanted-ciphertext) |
 | [2243-check-if-all-as-appears-before-all-bs](./2243-check-if-all-as-appears-before-all-bs) |
 | [2304-cells-in-a-range-on-an-excel-sheet](./2304-cells-in-a-range-on-an-excel-sheet) |
