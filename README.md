@@ -503,6 +503,7 @@
 
 | Problem Folder |
 | :--- |
+| [1916-find-center-of-star-graph](./1916-find-center-of-star-graph) |
 | [207-course-schedule](./207-course-schedule) |
 | [210-course-schedule-ii](./210-course-schedule-ii) |
 | [547-number-of-provinces](./547-number-of-provinces) |
