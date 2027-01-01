@@ -175,6 +175,7 @@
 | [2188-minimized-maximum-of-products-distributed-to-any-store](./2188-minimized-maximum-of-products-distributed-to-any-store) |
 | [2600-maximum-tastiness-of-candy-basket](./2600-maximum-tastiness-of-candy-basket) |
 | [2634-minimum-common-value](./2634-minimum-common-value) |
+| [278-first-bad-version](./278-first-bad-version) |
 | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | [3427-special-array-ii](./3427-special-array-ii) |
 | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
@@ -605,6 +606,13 @@
 | Problem Folder |
 | :--- |
 | [292-nim-game](./292-nim-game) |
+
+
+## Interactive
+
+| Problem Folder |
+| :--- |
+| [278-first-bad-version](./278-first-bad-version) |
 
 
 ## Kosaraju's Algorithm
